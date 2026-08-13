@@ -1,5 +1,33 @@
-document.getElementById("heroSlider").innerHTML=`
-<div style="height:650px;background:url('https://via.placeholder.com/1400x700') center/cover;display:flex;align-items:center;justify-content:center;">
-<h1 style="font-size:60px;color:white;">جہاد نیوز</h1>
+document.getElementById("heroSlider").innerHTML = `
+<div class="hero-slide"
+style="
+background-image:url('https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1600');
+">
+
+<div class="container">
+
+<div class="hero-content">
+
+<span class="hero-category">
+تازہ خبر
+</span>
+
+<h1>
+جہاد نیوز
+</h1>
+
+<p>
+پاکستان، دنیا، سیاست، کاروبار، کھیل،
+ٹیکنالوجی اور عالمی خبروں کا معتبر اردو پلیٹ فارم۔
+</p>
+
+<a href="#" class="hero-btn">
+مزید پڑھیں
+</a>
+
+</div>
+
+</div>
+
 </div>
 `;
