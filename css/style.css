@@ -1,1 +1,48 @@
+body{
+margin:0;
+font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;
+direction:rtl;
+background:#0f172a;
+color:#fff;
+}
 
+.main-header{
+background:#111;
+padding:20px;
+}
+
+.logo img{
+height:70px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:35px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+#heroSlider{
+height:650px;
+background:#1f2937;
+}
+
+.latest-news{
+padding:80px 0;
+}
+
+.news-card{
+background:#1e293b;
+border-radius:15px;
+overflow:hidden;
+}
