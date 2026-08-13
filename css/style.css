@@ -180,3 +180,455 @@ a{
     background:#1E293B;
 
 }
+/* ==========================================
+   HERO SLIDER
+========================================== */
+
+.hero-slide{
+    position:relative;
+    height:720px;
+    display:flex;
+    align-items:center;
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-slide::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to left,
+        rgba(0,0,0,.25),
+        rgba(0,0,0,.70),
+        rgba(0,0,0,.95)
+    );
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    max-width:700px;
+
+}
+
+.hero-category{
+
+    display:inline-block;
+
+    background:#C1121F;
+
+    color:#fff;
+
+    padding:10px 24px;
+
+    border-radius:40px;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.hero-content h1{
+
+    font-size:64px;
+
+    line-height:1.4;
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    line-height:2;
+
+    color:#ddd;
+
+    margin-bottom:30px;
+
+}
+
+.hero-btn{
+
+    display:inline-block;
+
+    padding:16px 35px;
+
+    background:#C1121F;
+
+    color:#fff;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.hero-btn:hover{
+
+    background:#fff;
+
+    color:#C1121F;
+
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:54px;
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    color:#bbb;
+
+    font-size:22px;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    width:140px;
+
+    height:4px;
+
+    display:block;
+
+    margin:18px auto;
+
+    border-radius:20px;
+
+    background:linear-gradient(to right,#C1121F,#D4AF37);
+
+}
+
+/* ==========================================
+   NEWS CARDS
+========================================== */
+
+.news-card{
+
+    background:#1E293B;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    height:100%;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.news-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.35);
+
+}
+
+.news-card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+}
+
+.news-content{
+
+    padding:25px;
+
+}
+
+.news-category{
+
+    display:inline-block;
+
+    background:#C1121F;
+
+    color:white;
+
+    padding:6px 16px;
+
+    border-radius:40px;
+
+    margin-bottom:18px;
+
+    font-size:14px;
+
+}
+
+.news-content h3{
+
+    font-size:28px;
+
+    color:white;
+
+    line-height:1.6;
+
+    margin-bottom:18px;
+
+}
+
+.news-content p{
+
+    color:#cfcfcf;
+
+    line-height:2;
+
+}
+
+.news-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:25px;
+
+    color:#aaa;
+
+}
+
+.read-more{
+
+    color:#D4AF37;
+
+    font-weight:bold;
+
+}
+
+.read-more:hover{
+
+    color:white;
+
+}
+/* ==========================================
+   ADVERTISEMENT SECTION
+========================================== */
+
+.ad-section{
+    padding:50px 0;
+}
+
+.ad-banner{
+    background:linear-gradient(135deg,#1e293b,#111827);
+    border:2px dashed rgba(212,175,55,.4);
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.ad-banner:hover{
+    border-color:#D4AF37;
+    transform:translateY(-5px);
+}
+
+.ad-banner h3{
+    color:#D4AF37;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.ad-banner p{
+    color:#ccc;
+    font-size:18px;
+}
+
+/* ==========================================
+   PHOTO GALLERY
+========================================== */
+
+.gallery{
+    padding:90px 0;
+}
+
+.gallery-item{
+    overflow:hidden;
+    border-radius:18px;
+    margin-bottom:25px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+/* ==========================================
+   VIDEO SECTION
+========================================== */
+
+.video-section{
+    padding:90px 0;
+}
+
+.video-card{
+    background:#1E293B;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.video-card iframe{
+    width:100%;
+    height:260px;
+    border:0;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.main-footer{
+    background:#050505;
+    padding:60px 0 30px;
+    border-top:2px solid rgba(212,175,55,.2);
+}
+
+.footer-logo{
+    height:90px;
+    margin-bottom:20px;
+}
+
+.main-footer h4{
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.main-footer p,
+.main-footer a{
+    color:#bbb;
+    text-decoration:none;
+    line-height:2;
+}
+
+.main-footer a:hover{
+    color:#fff;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.08);
+    margin-top:40px;
+    padding-top:20px;
+    text-align:center;
+    color:#888;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#C1121F;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.main-nav{
+    display:none;
+}
+
+.hero-slide{
+    height:520px;
+}
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.news-content h3{
+    font-size:22px;
+}
+
+}
+
+@media(max-width:768px){
+
+.logo img{
+    height:65px;
+}
+
+.hero-slide{
+    height:420px;
+}
+
+.hero-content{
+    padding:25px;
+}
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.hero-btn{
+    font-size:16px;
+    padding:12px 24px;
+}
+
+.section-title h2{
+    font-size:36px;
+}
+
+}
