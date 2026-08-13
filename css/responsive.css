@@ -1,1 +1,16 @@
+@media(max-width:768px){
 
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+.logo img{
+height:55px;
+}
+
+#heroSlider{
+height:420px;
+}
+
+}
